@@ -6,3 +6,6 @@ public/audio/*
 node_modules/
 .next/
 *.csv
+
+# Experimental files preserved in archive
+/experiments/
