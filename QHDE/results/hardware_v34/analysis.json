@@ -1,0 +1,69 @@
+{
+  "version": "QHDE-v0.33",
+  "job_id": "dc77taqnj2vs73dnvue0",
+  "backend": "ibm_marrakesh",
+  "n_records": 24,
+  "shots_per_model": 4096,
+  "means": {
+    "uniform": {
+      "hardware_optimum_probability": 0.007802327473958333,
+      "ideal_optimum_probability": 0.007975260416666666,
+      "noise_gap_pp": 0.017293294270833332
+    },
+    "p1": {
+      "hardware_optimum_probability": 0.082000732421875,
+      "ideal_optimum_probability": 0.10479929342352379,
+      "noise_gap_pp": 2.2798561001648787
+    },
+    "p2": {
+      "hardware_optimum_probability": 0.13818359375,
+      "ideal_optimum_probability": 0.2067028639209104,
+      "noise_gap_pp": 6.851927017091039
+    },
+    "p3": {
+      "hardware_optimum_probability": 0.17173258463541666,
+      "ideal_optimum_probability": 0.29707032400030325,
+      "noise_gap_pp": 12.533773936488663
+    }
+  },
+  "p3_minus_p2_mean_pp": 3.3548990885416665,
+  "p3_minus_p2_positive": 21,
+  "p3_minus_p2_negative": 3,
+  "p3_minus_p2_ties": 0,
+  "exploratory_music_entropy_vs_hardware_gain_spearman": {
+    "rho": 0.17987127919465942,
+    "p_uncorrected": 0.40032778740195346
+  },
+  "qpu_metrics": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.51.0,qiskit-2.6.1*",
+    "timestamps": {
+      "created": "2026-12-01T08:00:43.186277Z",
+      "finished": "2026-12-01T08:04:08.365434Z",
+      "running": "2026-12-01T08:01:04.946154Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 110,
+      "value": 1.828767,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 1.828767,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 110
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 107639780352
+  },
+  "notes": [
+    "Hardware-selected set comes from TRAIN, not a held-out test.",
+    "Two repetitions within one job do not establish separate calibration replication.",
+    "Same energy models and parameters as v0.30, model-scored optimum.",
+    "No quantum advantage; classical DP beats quantum for unconstrained four-chord chains."
+  ]
+}
